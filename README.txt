@@ -11,7 +11,7 @@ HOW TO RUN
 6. Practical 5 has css/ and js/ folders and is suitable for GitHub Pages / Netlify / Vercel.
 
 IMPORTANT CUSTOMIZATION
-- Replace "Your Name", email address, school/university names, dates, marks and project details with your own information.
+- Replace "Ajay Kumar", Rungta International Skills University.
 - The profile and fest/product images use online image URLs, so internet access is needed to display them.
 - Replace demonstration content with your actual details before submission.
 - Practical 2 schedule and Practical 3 prices are sample data.
